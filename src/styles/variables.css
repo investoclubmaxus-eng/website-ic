@@ -1,0 +1,46 @@
+:root {
+  --navy: #0E1A2B;
+  --navy-2: #13233A;
+  --navy-3: #1B2E49;
+  --ivory: #F4EFE6;
+  --ivory-2: #EAE3D6;
+  --paper: #FFFFFF;
+  --char: #1D1F23;
+  --ink: #111317;
+  --ink2: #171A1F;
+  --mute: #5D636D;
+  --mute-2: #8A8F98;
+  --mute-3: #B1B6BE;
+  --rule: rgba(23, 26, 31, 0.12);
+  --rule-2: rgba(23, 26, 31, 0.2);
+  --bronze: #B08D57;
+  --bronze-ink: #7D5C2C;
+  --champ: #D9C29A;
+  --accent: #E2261D;
+  --accent-gold: #C99C62;
+  --accent-gold-light: #E8C995;
+  --on-navy: #F4EFE6;
+  --on-navy-mute: rgba(244, 239, 230, 0.62);
+  --rule-navy: rgba(244, 239, 230, 0.14);
+  --err: #A2412B;
+  --success: #2E7D32;
+
+  --f-serif: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
+  --f-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --f-mono: 'IBM Plex Mono', 'DM Mono', monospace;
+  --f-display: 'Red Hat Display', 'Manrope', sans-serif;
+
+  --g: clamp(20px, 4.4vw, 64px);
+  --wrap: min(1312px, calc(100% - 2 * var(--g)));
+  --sec: clamp(72px, 8vw, 136px);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.12);
+  --e-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --tr-fast: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  --tr-norm: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}

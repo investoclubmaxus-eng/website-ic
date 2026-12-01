@@ -1,0 +1,177 @@
+.ftx {
+  background-color: var(--navy);
+  color: var(--on-navy);
+  position: relative;
+  padding-top: clamp(80px, 12vw, 160px);
+  padding-bottom: 40px;
+  margin-top: auto;
+  overflow: hidden;
+}
+
+.ftx-skyline {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: clamp(80px, 12vw, 140px);
+  pointer-events: none;
+  opacity: 0.15;
+  overflow: hidden;
+}
+
+.skyline-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom;
+  filter: invert(1);
+}
+
+.ftx-content {
+  position: relative;
+  z-index: 2;
+}
+
+.ftx-top {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1.6fr;
+  gap: clamp(24px, 4vw, 56px);
+  margin-bottom: 56px;
+}
+
+.ftx-logo {
+  font-family: var(--f-serif);
+  font-size: 32px;
+  font-weight: 500;
+  color: #fff;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.ftx-tagline {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--on-navy-mute);
+  margin-bottom: 24px;
+  max-width: 440px;
+}
+
+.ftx-badges {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ftx-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: rgba(244, 239, 230, 0.08);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--champ);
+}
+
+.ftx-h4 {
+  font-family: var(--f-display);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.ftx-nav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ftx-nav a {
+  font-size: 14px;
+  color: var(--on-navy-mute);
+  transition: color var(--tr-fast);
+}
+
+.ftx-nav a:hover {
+  color: var(--champ);
+}
+
+.ftx-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.ftx-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--on-navy-mute);
+  transition: color var(--tr-fast);
+}
+
+.ftx-contact-item:hover {
+  color: #fff;
+}
+
+.ftx-contact-item svg {
+  color: var(--champ);
+  flex-shrink: 0;
+}
+
+.ftx-hours {
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgba(244, 239, 230, 0.45);
+}
+
+.ftx-disclaimer {
+  padding-top: 24px;
+  border-top: 1px solid var(--rule-navy);
+  font-size: 12px;
+  line-height: 1.7;
+  color: rgba(244, 239, 230, 0.5);
+  margin-bottom: 32px;
+}
+
+.ftx-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: rgba(244, 239, 230, 0.5);
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.ftx-legal-links {
+  display: flex;
+  gap: 20px;
+}
+
+.ftx-legal-links a {
+  color: inherit;
+}
+
+.ftx-legal-links a:hover {
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .ftx-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .ftx-top {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
