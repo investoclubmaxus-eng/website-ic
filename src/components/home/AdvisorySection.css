@@ -1,0 +1,100 @@
+.advisory-sec {
+  position: relative;
+}
+
+.advisory-sub {
+  max-width: 460px;
+  font-size: 14px;
+  color: var(--mute);
+  line-height: 1.6;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 32px);
+  margin-bottom: clamp(40px, 6vw, 64px);
+}
+
+.pillar-card {
+  background: var(--ivory);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  padding: clamp(24px, 3.5vw, 36px);
+  transition: transform var(--tr-fast), box-shadow var(--tr-fast);
+}
+
+.pillar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(14, 26, 43, 0.06);
+}
+
+.pillar-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background: var(--navy);
+  color: var(--champ);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.pillar-card h3 {
+  font-family: var(--f-serif);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 12px;
+  line-height: 1.25;
+}
+
+.pillar-card p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--mute);
+}
+
+/* CTA Banner */
+.advisory-cta-banner {
+  background: var(--navy);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: clamp(28px, 4vw, 44px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  box-shadow: 0 16px 40px rgba(14, 26, 43, 0.2);
+}
+
+.cta-banner-text h3 {
+  font-family: var(--f-serif);
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.cta-banner-text p {
+  font-size: 14px;
+  color: var(--on-navy-mute);
+}
+
+.cta-banner-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 800px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+  .advisory-cta-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

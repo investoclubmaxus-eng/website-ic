@@ -1,0 +1,45 @@
+.not-found-page {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 20px 80px;
+  background: var(--ivory);
+  text-align: center;
+}
+
+.nf-content {
+  max-width: 600px;
+}
+
+.nf-kicker {
+  font-family: var(--f-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--err);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.nf-h1 {
+  font-family: var(--f-serif);
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 400;
+  color: var(--navy);
+  margin-bottom: 16px;
+}
+
+.nf-p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--mute);
+  margin-bottom: 32px;
+}
+
+.nf-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}

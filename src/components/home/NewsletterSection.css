@@ -1,0 +1,138 @@
+.nl-sec {
+  position: relative;
+}
+
+.nl-card {
+  background: var(--navy);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: clamp(32px, 5vw, 64px);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+  box-shadow: 0 20px 50px rgba(14, 26, 43, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.nl-kicker {
+  font-family: var(--f-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--champ);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.nl-title {
+  font-family: var(--f-serif);
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 300;
+  line-height: 1.15;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.nl-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--champ);
+}
+
+.nl-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--on-navy-mute);
+  margin-bottom: 20px;
+}
+
+.nl-badges {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--champ);
+}
+
+.nl-badges span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nl-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nl-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  transition: border-color var(--tr-fast), background var(--tr-fast);
+}
+
+.nl-input-wrap:focus-within {
+  border-color: var(--champ);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.nl-icon {
+  color: var(--champ);
+  flex-shrink: 0;
+}
+
+.nl-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+}
+
+.nl-input::placeholder {
+  color: var(--on-navy-mute);
+}
+
+.nl-submit {
+  padding: 14px 24px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.nl-success {
+  background: rgba(46, 125, 50, 0.2);
+  border: 1px solid rgba(166, 245, 192, 0.3);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  text-align: center;
+}
+
+.success-icon {
+  color: #a6f5c0;
+  margin-bottom: 12px;
+}
+
+.nl-success h4 {
+  font-family: var(--f-serif);
+  font-size: 20px;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.nl-success p {
+  font-size: 13px;
+  color: var(--on-navy-mute);
+}
+
+@media (max-width: 860px) {
+  .nl-card {
+    grid-template-columns: 1fr;
+  }
+}
